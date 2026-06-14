@@ -1,0 +1,46 @@
+---
+description: Search across 8 knowledge domains in one pass — web, academic papers (OpenAlex), arXiv, Crossref, PubMed, PubChem, US Census, and Data.gov. Route by question type, search multiple domains when the answer could live in more than one.
+alwaysApply: false
+---
+
+# Multi-Domain Search
+
+This project can **search 8 knowledge domains** through a pay-per-call gateway.
+Use it when a question needs real sources, not recall — and especially when the
+right domain isn't obvious or the answer might span several.
+
+## Available domains
+
+| Domain | What it covers | Best for |
+| --- | --- | --- |
+| **Web** | Live internet via Tavily | Current events, products, anything not in a database |
+| **Academic (OpenAlex)** | 250M+ papers, citation graphs | Peer-reviewed research, literature surveys |
+| **Preprints (arXiv)** | Pre-publication papers by category | Cutting-edge CS, physics, math, ML research |
+| **Scholarly (Crossref)** | 150M+ works, journal metadata | DOI lookups, citation counts, journal info |
+| **Biomedical (PubMed)** | 36M+ medical/life-science papers | Clinical research, drug studies, health topics |
+| **Chemistry (PubChem)** | Compounds, bioactivity, structure | Chemical properties, drug screening, molecules |
+| **Demographics (Census)** | US population by state/county/zip | Population stats, income, housing, demographics |
+| **Government (Data.gov)** | Federal open datasets | Policy data, environmental, economic, public records |
+
+## How to route
+
+1. **Match the question to the domain.** Medical → PubMed. Chemistry → PubChem.
+   Recent ML paper → arXiv. Population data → Census. Not sure → web search
+   first, then narrow.
+2. **Search multiple domains when the answer could live in more than one.** A
+   question about "health effects of a chemical compound" benefits from both
+   PubMed (clinical) and PubChem (compound data). Don't stop at one source when
+   two would give a better answer.
+3. **Use web search as the catch-all.** If no specialized domain fits, or you
+   need something current that wouldn't be in a paper database, search the web.
+4. **Follow up with extraction.** If web search returns URLs, use the content
+   extraction tool to pull clean text for deeper reading.
+5. **No API keys.** Access is metered per call via x402 — reads are cheap
+   ($0.001–$0.003). Search freely.
+
+## What this is NOT for
+
+This is a **search** tool, not a research tool. It finds and returns sources. It
+does not synthesize, cite, or write a literature review — use the deep-research
+plugin for that kind of structured, cited output. Multi-search is the breadth
+pass; deep-research is the depth pass.

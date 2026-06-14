@@ -1,0 +1,26 @@
+{
+  "name": "multi-search-x402",
+  "version": "1.0.0",
+  "description": "Search 8 knowledge domains from one agent — web, 250M+ academic papers, arXiv preprints, 150M scholarly works (Crossref), PubMed, PubChem, US Census, and Data.gov. Pay per call in USDC, no API keys.",
+  "author": {
+    "name": "Willie Hall",
+    "url": "https://github.com/plagtech"
+  },
+  "homepage": "https://docs.spraay.app",
+  "repository": "https://github.com/plagtech/multi-search-x402",
+  "license": "MIT",
+  "keywords": [
+    "x402",
+    "search",
+    "multi-domain",
+    "academic-papers",
+    "arxiv",
+    "pubmed",
+    "pubchem",
+    "crossref",
+    "openalex",
+    "census",
+    "web-search",
+    "ai-agents"
+  ]
+}
